@@ -60,7 +60,7 @@ jobs:
       - name: Check go.mod and go.sum are tidy
         run: go mod tidy -diff
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
 
